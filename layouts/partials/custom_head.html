@@ -8,6 +8,11 @@
     }
   })();
 </script>
+{{- /* The plant drawings are embedded as data URIs. As separate files they
+       arrived after the first paint, so they flickered on every page change. */ -}}
+{{- $vines := printf "url(data:image/svg+xml;base64,%s)" ((resources.Get "images/vines.svg").Content | base64Encode) | safeCSS -}}
+{{- $leaves := printf "url(data:image/svg+xml;base64,%s)" ((resources.Get "images/vine-leaves.svg").Content | base64Encode) | safeCSS -}}
+{{- $meadow := printf "url(data:image/svg+xml;base64,%s)" ((resources.Get "images/meadow.svg").Content | base64Encode) | safeCSS }}
 <style>
   /* Manual theme override — [data-theme] beats the theme's
      prefers-color-scheme media query; without it, system preference applies */
@@ -76,7 +81,7 @@
     left: 0;
     height: 240px;
     background: var(--heading-color);
-    mask: url(/images/meadow.svg) repeat-x bottom luminance;
+    mask: {{ $meadow }} repeat-x bottom luminance;
     pointer-events: none;
   }
 
@@ -101,9 +106,9 @@
       /* Stems and flowers run to the bottom; the leaves stop above the
          meadow, on a 75px line that no leaf in the drawing crosses */
       mask:
-        url(/images/vines.svg) repeat-y luminance,
+        {{ $vines }} repeat-y luminance,
         linear-gradient(#000 round(down, 100% - 240px, 75px), transparent 0),
-        url(/images/vine-leaves.svg) repeat-y luminance;
+        {{ $leaves }} repeat-y luminance;
       mask-composite: add, intersect;
       pointer-events: none;
     }
