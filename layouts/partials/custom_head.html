@@ -54,6 +54,35 @@
     filter: invert(1);
   }
 
+  /* Vines down the side gutters, desktop only. Used as a mask so the
+     lines take the theme's colour: white in the SVG shows, black hides. */
+  @media screen and (min-width: 1200px) {
+    html {
+      position: relative;
+      min-height: 100%;
+    }
+
+    html::before,
+    html::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      /* centred in the gutter beside the 760px text column */
+      left: calc((100% - 760px) / 4 - 100px);
+      width: 200px;
+      background: var(--heading-color);
+      mask: url(/images/vines.svg) repeat-y luminance;
+      pointer-events: none;
+    }
+
+    html::after {
+      left: auto;
+      right: calc((100% - 760px) / 4 - 100px);
+      transform: scaleX(-1);
+    }
+  }
+
   ul.home-posts {
     list-style-type: none;
     padding: unset;
