@@ -54,14 +54,40 @@
     filter: invert(1);
   }
 
-  /* Vines down the side gutters, desktop only. Used as a mask so the
+  /* Line-art plants: a meadow along the bottom of every page and, on
+     desktop, vines down the side gutters. The SVGs are used as masks so the
      lines take the theme's colour: white in the SVG shows, black hides. */
-  @media screen and (min-width: 1200px) {
-    html {
-      position: relative;
-      min-height: 100%;
-    }
+  html {
+    position: relative;
+    min-height: 100%;
+  }
 
+  body {
+    padding-bottom: 240px;
+  }
+
+  body::before,
+  body::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 240px;
+    background: var(--heading-color);
+    mask: url(/images/meadow.svg) repeat-x bottom luminance;
+    pointer-events: none;
+  }
+
+  /* Backing in the page colour under every meadow shape, so the vines
+     pass behind its leaves and flowers */
+  body::before {
+    background: var(--background-color);
+    mask-mode: alpha;
+  }
+
+  @media screen and (min-width: 1200px) {
     html::before,
     html::after {
       content: "";
@@ -72,7 +98,13 @@
       left: calc((100% - 760px) / 4 - 100px);
       width: 200px;
       background: var(--heading-color);
-      mask: url(/images/vines.svg) repeat-y luminance;
+      /* Stems and flowers run to the bottom; the leaves stop above the
+         meadow, on a 75px line that no leaf in the drawing crosses */
+      mask:
+        url(/images/vines.svg) repeat-y luminance,
+        linear-gradient(#000 round(down, 100% - 240px, 75px), transparent 0),
+        url(/images/vine-leaves.svg) repeat-y luminance;
+      mask-composite: add, intersect;
       pointer-events: none;
     }
 
@@ -81,6 +113,14 @@
       right: calc((100% - 760px) / 4 - 100px);
       transform: scaleX(-1);
     }
+  }
+
+  video {
+    display: block;
+    margin: 1.5rem 0;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
   }
 
   ul.home-posts {

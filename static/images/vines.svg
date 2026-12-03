@@ -11,47 +11,6 @@
 <g id="b"><path vector-effect="non-scaling-stroke" fill="#000" stroke-width="1.7" d="M0 0C-5 2-5 9 0 13C5 9 5 2 0 0Z"/><path stroke-width=".9" d="M0 0V8M-2 2.5V7M2 2.5V7"/></g>
 </defs>
 <g filter="url(#ink)">
-<use href="#l" transform="translate(118.3 14) rotate(34.8) scale(1.1)"/>
-<use href="#l" transform="translate(118.3 914) rotate(34.8) scale(1.1)"/>
-<use href="#l" transform="translate(116.9 53) rotate(148.3) scale(.8)"/>
-<use href="#l" transform="translate(108.9 91) rotate(54.1) scale(.9)"/>
-<use href="#l" transform="translate(90.6 207) rotate(141.5) scale(.9)"/>
-<use href="#l" transform="translate(90 246) rotate(141.2) scale(1.1)"/>
-<use href="#l" transform="translate(88.3 285.5) rotate(143.9) scale(.8)"/>
-<use href="#l" transform="translate(85.1 324.5) rotate(144.7) scale(.9)"/>
-<use href="#l" transform="translate(83.3 363.5) rotate(139.6) scale(1.1)"/>
-<use href="#l" transform="translate(87 402.5) rotate(128.8) scale(.8)"/>
-<use href="#l" transform="translate(98.2 440) rotate(118.7) scale(.9)"/>
-<use href="#l" transform="translate(114.3 476) rotate(14.6) scale(1.1)"/>
-<use href="#l" transform="translate(130.2 511.5) rotate(118.8) scale(.8)"/>
-<use href="#l" transform="translate(140.1 549.5) rotate(33.8) scale(.9)"/>
-<use href="#l" transform="translate(81.7 691.5) rotate(67.6) scale(1.1)"/>
-<use href="#l" transform="translate(67.7 728) rotate(152.5) scale(.8)"/>
-<use href="#l" transform="translate(66.6 767) rotate(30.8) scale(.9)"/>
-<use href="#l" transform="translate(94.4 839.5) rotate(14.5) scale(.8)"/>
-<use href="#l" transform="translate(109.7 875.5) rotate(120.9) scale(.9)"/>
-<use href="#l" transform="translate(109.7 -24.5) rotate(120.9) scale(.9)"/>
-<use href="#l" transform="translate(79.2 32) rotate(146.9) scale(1.1)"/>
-<use href="#l" transform="translate(79.2 932) rotate(146.9) scale(1.1)"/>
-<use href="#l" transform="translate(70.8 71) rotate(152.5) scale(.8)"/>
-<use href="#l" transform="translate(69.7 110) rotate(126.6) scale(.9)"/>
-<use href="#l" transform="translate(110.5 178) rotate(7.1) scale(.8)"/>
-<use href="#l" transform="translate(125.2 214.5) rotate(133.6) scale(.9)"/>
-<use href="#l" transform="translate(119.7 253.5) rotate(56.9) scale(1.1)"/>
-<use href="#l" transform="translate(109.7 292) rotate(47.6) scale(.8)"/>
-<use href="#l" transform="translate(110.9 332) rotate(32.1) scale(.9)"/>
-<use href="#l" transform="translate(81.2 443.5) rotate(166) scale(.9)"/>
-<use href="#l" transform="translate(72.9 482) rotate(34) scale(1.1)"/>
-<use href="#l" transform="translate(86.5 519) rotate(111.3) scale(.8)"/>
-<use href="#l" transform="translate(105 554.5) rotate(17.8) scale(.9)"/>
-<use href="#l" transform="translate(112.3 593) rotate(140.4) scale(1.1)"/>
-<use href="#l" transform="translate(116.3 672) rotate(121.6) scale(.9)"/>
-<use href="#l" transform="translate(130.2 709.5) rotate(23) scale(1.1)"/>
-<use href="#l" transform="translate(131.8 748.5) rotate(155.6) scale(.8)"/>
-<use href="#l" transform="translate(113 783.5) rotate(75.7) scale(.9)"/>
-<use href="#l" transform="translate(75.9 852.5) rotate(47.2) scale(.8)"/>
-<use href="#l" transform="translate(78 892.5) rotate(132.4) scale(.9)"/>
-<use href="#l" transform="translate(78 -7.5) rotate(132.4) scale(.9)"/>
 <path stroke-width="2.3" d="M113.6 -12l.8 3l.7 3l.7 3l.6 3l.5 3l.5 3l.4 3l.3 3l.3 3l.2 3l.2 3l.1 3l0 3l0 3l-.1 3l-.1 3l-.2 3l-.3 3l-.3 3l-.3 3l-.4 3l-.4 3l-.5 3l-.5 3l-.6 3l-.5 3l-.7 3l-.6 3l-.7 3l-.6 3l-.8 3l-.7 3l-.7 3l-.8 3l-.7 3l-.8 3l-.7 3l-.8 3l-.8 3l-.7 3l-.8 3l-.7 3l-.7 3l-.8 3l-.7 3l-.6 3l-.7 3l-.7 3l-.6 3l-.6 3l-.6 3l-.5 3l-.5 3l-.5 3l-.5 3l-.5 3l-.4 3l-.4 3l-.4 3l-.3 3l-.3 3l-.3 3l-.3 3l-.2 3l-.3 3l-.2 3l-.1 3l-.2 3l-.2 3l-.1 3l-.1 3l-.1 3l-.1 3l-.1 3l0 3l-.1 3l0 3l-.1 3l0 3l-.1 3l0 3l0 3l-.1 3l0 3l-.1 3l0 3l-.1 3l-.1 3l-.1 3l-.1 3l-.1 3l-.1 3l-.1 3l-.1 3l-.2 3l-.2 3l-.1 3l-.2 3l-.2 3l-.2 3l-.2 3l-.3 3l-.2 3l-.2 3l-.3 3l-.2 3l-.3 3l-.2 3l-.3 3l-.3 3l-.2 3l-.3 3l-.2 3l-.2 3l-.3 3l-.2 3l-.2 3l-.1 3l-.2 3l-.1 3l-.2 3l0 3l-.1 3l0 3l0 3l0 3l.1 3l.1 3l.1 3l.2 3l.2 3l.3 3l.3 3l.4 3l.4 3l.5 3l.5 3l.6 3l.6 3l.6 3l.7 3l.8 3l.8 3l.9 3l.9 3l.9 3l1 3l1.1 3l1 3l1.2 3l1.1 3l1.2 3l1.3 3l1.2 3l1.3 3l1.4 3l1.3 3l1.4 3l1.4 3l1.4 3l1.4 3l1.4 3l1.5 3l1.4 3l1.4 3l1.4 3l1.4 3l1.4 3l1.4 3l1.3 3l1.3 3l1.3 3l1.3 3l1.2 3l1.1 3l1.2 3l1 3l1 3l1 3l.9 3l.8 3l.8 3l.7 3l.6 3l.5 3l.5 3l.4 3l.3 3l.2 3l.1 3l.1 3l-.1 3l-.1 3l-.2 3l-.3 3l-.4 3l-.5 3l-.6 3l-.7 3l-.7 3l-.8 3l-.9 3l-1 3l-1.1 3l-1.2 3l-1.2 3l-1.3 3l-1.4 3l-1.4 3l-1.5 3l-1.5 3l-1.6 3l-1.7 3l-1.7 3l-1.7 3l-1.8 3l-1.8 3l-1.9 3l-1.8 3l-1.9 3l-1.9 3l-1.9 3l-1.9 3l-1.9 3l-1.9 3l-1.9 3l-1.9 3l-1.8 3l-1.9 3l-1.8 3l-1.7 3l-1.7 3l-1.7 3l-1.6 3l-1.6 3l-1.5 3l-1.5 3l-1.4 3l-1.3 3l-1.2 3l-1.2 3l-1.1 3l-1 3l-1 3l-.8 3l-.8 3l-.7 3l-.6 3l-.5 3l-.4 3l-.3 3l-.2 3l-.2 3l0 3l0 3l.2 3l.2 3l.3 3l.4 3l.4 3l.6 3l.6 3l.7 3l.8 3l.9 3l.9 3l1 3l1 3l1.1 3l1.1 3l1.2 3l1.3 3l1.2 3l1.4 3l1.3 3l1.4 3l1.4 3l1.4 3l1.4 3l1.5 3l1.4 3l1.5 3l1.4 3l1.4 3l1.5 3l1.4 3l1.4 3l1.3 3l1.4 3l1.3 3l1.3 3l1.2 3l1.2 3l1.1 3l1.1 3l1.1 3l1 3l1 3l.9 3l.8 3l.8 3l.7 3l.7 3l.6 3l.5 3l.5 3l.4 3l.3 3"/>
 <path stroke-width="2.3" d="M77.4 -12l.4 3l.4 3l.4 3l.4 3l.3 3l.2 3l.3 3l.1 3l.1 3l0 3l0 3l-.1 3l-.2 3l-.3 3l-.4 3l-.4 3l-.5 3l-.5 3l-.6 3l-.7 3l-.7 3l-.7 3l-.7 3l-.8 3l-.7 3l-.7 3l-.8 3l-.6 3l-.6 3l-.6 3l-.5 3l-.4 3l-.3 3l-.2 3l-.1 3l0 3l.1 3l.3 3l.4 3l.5 3l.7 3l.9 3l.9 3l1.2 3l1.2 3l1.4 3l1.5 3l1.6 3l1.8 3l1.8 3l2 3l2 3l2.1 3l2.1 3l2.2 3l2.2 3l2.2 3l2.3 3l2.2 3l2.1 3l2.2 3l2.1 3l2 3l1.9 3l1.8 3l1.8 3l1.6 3l1.5 3l1.3 3l1.3 3l1 3l1 3l.7 3l.7 3l.5 3l.3 3l.2 3l.1 3l-.1 3l-.2 3l-.4 3l-.4 3l-.5 3l-.7 3l-.7 3l-.8 3l-.8 3l-.9 3l-.9 3l-.9 3l-1 3l-.9 3l-.9 3l-.9 3l-.9 3l-.8 3l-.7 3l-.7 3l-.7 3l-.5 3l-.5 3l-.4 3l-.3 3l-.2 3l-.1 3l-.1 3l0 3l.1 3l.2 3l.2 3l.3 3l.4 3l.3 3l.4 3l.4 3l.4 3l.5 3l.4 3l.3 3l.4 3l.3 3l.2 3l.2 3l0 3l0 3l-.1 3l-.1 3l-.3 3l-.5 3l-.5 3l-.6 3l-.8 3l-.8 3l-1 3l-1.1 3l-1.2 3l-1.3 3l-1.4 3l-1.4 3l-1.6 3l-1.6 3l-1.6 3l-1.7 3l-1.8 3l-1.7 3l-1.8 3l-1.7 3l-1.8 3l-1.6 3l-1.7 3l-1.5 3l-1.5 3l-1.4 3l-1.3 3l-1.2 3l-1.1 3l-.9 3l-.8 3l-.7 3l-.5 3l-.3 3l-.2 3l0 3l.1 3l.3 3l.4 3l.6 3l.7 3l.9 3l1 3l1.2 3l1.2 3l1.3 3l1.5 3l1.5 3l1.5 3l1.7 3l1.6 3l1.7 3l1.7 3l1.7 3l1.7 3l1.6 3l1.6 3l1.6 3l1.5 3l1.4 3l1.3 3l1.3 3l1.1 3l1.1 3l1 3l.8 3l.8 3l.6 3l.5 3l.5 3l.3 3l.2 3l.2 3l0 3l0 3l0 3l-.2 3l-.2 3l-.2 3l-.2 3l-.3 3l-.2 3l-.3 3l-.2 3l-.2 3l-.2 3l-.1 3l-.1 3l0 3l.1 3l.2 3l.2 3l.3 3l.4 3l.5 3l.6 3l.6 3l.8 3l.8 3l.9 3l1 3l1 3l1.1 3l1.1 3l1.2 3l1.1 3l1.2 3l1.2 3l1.2 3l1.2 3l1.1 3l1 3l1 3l.9 3l.9 3l.7 3l.6 3l.5 3l.4 3l.2 3l.1 3l0 3l-.3 3l-.3 3l-.5 3l-.7 3l-.9 3l-1 3l-1.1 3l-1.3 3l-1.4 3l-1.6 3l-1.7 3l-1.8 3l-1.8 3l-2 3l-2.1 3l-2.1 3l-2.2 3l-2.2 3l-2.2 3l-2.2 3l-2.3 3l-2.2 3l-2.2 3l-2.1 3l-2 3l-2 3l-1.9 3l-1.9 3l-1.7 3l-1.6 3l-1.5 3l-1.3 3l-1.3 3l-1.1 3l-.9 3l-.9 3l-.7 3l-.6 3l-.4 3l-.4 3l-.2 3l-.1 3l-.1 3l.1 3l.2 3l.2 3l.3 3l.3 3l.3 3l.4 3l.4 3l.4 3l.4 3l.4 3l.4 3l.3 3l.2 3l.3 3l.1 3"/>
 <path stroke="#000" stroke-width="7" stroke-linecap="butt" d="M89 148L90.4 150L91.9 152L93.3 154L94.8 156L96.3 158L97.8 160L99.3 162L100.7 164"/><path stroke-width="2.3" d="M86.9 145L88.3 147L89.7 149L91.1 151L92.6 153L94.1 155L95.5 157L97 159L98.5 161L100 163L101.5 165L102.9 167"/>

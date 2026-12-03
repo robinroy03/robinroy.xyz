@@ -5,7 +5,7 @@ weight = 1
 description = "hi i'm robin welcome to my little place on the internet"
 +++
 
-![cat](/images/cat.webp)
+{{< video src="/videos/lake.mp4" width="720" height="540" >}}
 
 Welcome to my little place on the internet. I like to work on things that are a net positive for society.
 
